@@ -1,0 +1,153 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #121212;
+    color: white;
+}
+ 
+header{
+    padding: 20px;
+    background-color: #1e1e1e;
+}
+nav{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    
+}
+nav a{
+    text-decoration: none;
+    color: black;
+    color: white;
+}
+section{
+    padding: 60px 20px;
+}
+#home{
+    text-align: center;
+}
+#home h1{
+    font-size:3rem ;
+}
+#home h2{
+    margin-bottom:20px ;
+}
+#home p{
+    max-width: 700px;
+    margin: 0 auto;
+}
+.home-buttons{
+    margin-top: 20px;
+    justify-content: center;
+    display: flex;
+    gap: 15px;
+}
+.home-buttons a {
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 1px solid white;
+    color: white;
+    transition: 0.3s;
+    border-radius: 10px;
+}
+.home-buttons a:hover{
+    background-color: white;
+    color: black;
+}
+.skills-container{
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+.skills-container li{
+    border: 1px solid white;
+    padding: 15px;
+    text-align: center;
+}
+#skills h2{
+    text-align: center ;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+.skills-container li:hover{
+    transform: translateY(-5px);
+}
+#projects h2{
+    text-align: center;
+    margin-bottom: 30px;
+}
+.projects-container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+}
+.single-project{
+    border: 1px solid white ;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+.single-project:hover{
+    transform: translateY(-8px);
+}
+.single-project a{
+    text-decoration: none;
+    color: white;
+    border: 1px solid white;
+    padding: 8px 15px;
+    display: inline-block;
+    margin-top: 10px;
+    border-radius:10px ;
+}
+.single-project a:hover{
+    background-color: white;
+    color: black;
+}
+.single-project ul {
+    margin-left:30px  ;
+}
+#contact {
+    text-align: center;
+}
+#contact h2{
+    margin-bottom: 20px;
+}
+#contact p{
+    margin-bottom: 15px;
+}
+#contact a{
+    text-decoration: none;
+    color: white;
+}
+#contact a:hover{
+    text-decoration: underline;
+}
+footer{
+    text-align: center;
+    padding: 20px;
+    background-color: #1e1e1e;
+}
+@media (max-width: 768px){
+
+    nav{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .skills-container{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .projects-container{
+        grid-template-columns: 1fr;
+    }
+
+}
